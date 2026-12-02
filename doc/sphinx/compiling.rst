@@ -14,6 +14,14 @@ SL6/CentOS7
    sudo yum install openssl-devel libxml2-devel gsoap-devel \
                     doxygen cmake abi-compliance-checker
 
+openSUSE
+~~~~~~~~
+
+::
+
+   sudo zypper install libopenssl-devel libxml2-devel gsoap-devel \
+                       doxygen cmake abi-compliance-checker
+
 Ubuntu
 ~~~~~~
 

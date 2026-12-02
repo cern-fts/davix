@@ -10,6 +10,13 @@ You will find packages for davix in all of these_ repositories. Once you have en
 
 .. _these: https://dmc.web.cern.ch/repositories
 
+openSUSE
+--------
+
+You can install davix from the openSUSE repositories. ::
+
+  sudo zypper install davix
+
 Ubuntu
 ------
 
